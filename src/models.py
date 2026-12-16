@@ -137,6 +137,7 @@ class PersistentData(BaseModel):
         "/levels/jungle_rock_island/info.json": None,
         "/levels/small_island/info.json": None,
         "/levels/smallgrid/info.json": None,
+        "/levels/snowy_mountain/info.json": None,
         "/levels/utah/info.json": None,
         "/levels/west_coast_usa/info.json": None,
     }
